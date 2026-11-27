@@ -308,6 +308,204 @@ h1 {
     color: var(--primary);
 }
 
+/* join page */
+.join-form {
+    background-color: var(--white);
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.join-form fieldset {
+    border: 1px solid var(--secondary);
+    border-radius: 8px;
+    margin: 0 0 1rem;
+    padding: 0.5rem 1rem 1rem;
+}
+
+.join-form legend {
+    padding: 0 0.4rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.join-form label {
+    display: block;
+    margin-top: 0.75rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.join-form input,
+.join-form select,
+.join-form textarea {
+    display: block;
+    width: 100%;
+    margin-top: 0.3rem;
+    padding: 0.6rem;
+    font-family: var(--font);
+    font-size: 1rem;
+    font-weight: 400;
+    background-color: var(--white);
+    border: 1px solid #767676;
+    border-radius: 5px;
+}
+
+.join-form input:focus,
+.join-form select:focus,
+.join-form textarea:focus {
+    outline: 3px solid var(--accent);
+    border-color: var(--primary);
+}
+
+.join-form input[type="submit"] {
+    margin-top: 0;
+    font-weight: 700;
+    color: var(--white);
+    background-color: var(--primary);
+    border: none;
+    cursor: pointer;
+}
+
+.join-form input[type="submit"]:hover {
+    background-color: var(--secondary);
+}
+
+.levels {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.level-card {
+    padding: 1rem;
+    text-align: center;
+    background-color: var(--white);
+    border: 1px solid #cccccc;
+    border-left: 8px solid var(--secondary);
+    border-radius: 8px;
+    opacity: 0;
+    animation: slide-in 0.8s ease-out forwards;
+}
+
+.level-card h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--primary);
+}
+
+.level-card p {
+    margin: 0.3rem 0 0.6rem;
+}
+
+.level-card a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.level-card.bronze {
+    border-left-color: #a0632a;
+    animation-delay: 0.2s;
+}
+
+.level-card.silver {
+    border-left-color: #8a8a8a;
+    animation-delay: 0.4s;
+}
+
+.level-card.gold {
+    border-left-color: var(--accent);
+    animation-delay: 0.6s;
+}
+
+@keyframes slide-in {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .level-card {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+dialog {
+    width: min(90%, 450px);
+    padding: 1.5rem;
+    border: none;
+    border-top: 8px solid var(--primary);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px #00000059;
+}
+
+dialog::backdrop {
+    background-color: #000000a6;
+}
+
+dialog h2 {
+    margin-top: 0;
+    color: var(--primary);
+}
+
+.close-modal {
+    padding: 0.5rem 1.5rem;
+    font-family: var(--font);
+    font-size: 1rem;
+    color: var(--white);
+    background-color: var(--primary);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* thank you page */
+.application {
+    max-width: 600px;
+    margin-bottom: 1.5rem;
+    padding: 1rem 1.5rem;
+    background-color: var(--white);
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.application h2 {
+    margin-top: 0;
+    color: var(--primary);
+}
+
+.application dt {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.application dd {
+    min-height: 1.2em;
+    margin: 0 0 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+.cta-link {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    background-color: var(--accent);
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.cta-link:hover {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
 /* footer */
 footer {
     background-color: var(--primary);

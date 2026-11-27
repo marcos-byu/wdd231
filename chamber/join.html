@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join | São Paulo Chamber of Commerce</title>
+    <meta name="description" content="Apply for membership in the São Paulo Chamber of Commerce. Compare membership levels and their benefits.">
+    <meta name="author" content="Marcos da Silva">
+
+    <meta property="og:title" content="São Paulo Chamber of Commerce - Join">
+    <meta property="og:description" content="Apply for membership in the São Paulo Chamber of Commerce. Compare membership levels and their benefits.">
+    <meta property="og:image" content="https://marcos-byu.github.io/wdd231/chamber/images/chamber-og.png">
+    <meta property="og:url" content="https://marcos-byu.github.io/wdd231/chamber/join.html">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/join.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Chamber logo" width="50" height="50">
+        <span class="site-name">São Paulo Chamber of Commerce</span>
+        <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links"></button>
+    </header>
+
+    <nav>
+        <ul id="nav-links" class="navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="directory.html">Directory</a></li>
+            <li class="active"><a href="join.html" aria-current="page">Join</a></li>
+            <li><a href="discover.html">Discover</a></li>
+        </ul>
+    </nav>
+
+    <main class="join">
+        <h1>Join the Chamber</h1>
+
+        <form action="thankyou.html" method="get" class="join-form">
+            <fieldset>
+                <legend>Applicant</legend>
+                <label>First Name
+                    <input type="text" name="first" title="Enter your first name" autocomplete="given-name" required>
+                </label>
+                <label>Last Name
+                    <input type="text" name="last" title="Enter your last name" autocomplete="family-name" required>
+                </label>
+                <label>Organizational Title
+                    <input type="text" name="title" title="At least 7 characters: letters, hyphens, and spaces only" autocomplete="organization-title" pattern="[A-Za-z\- ]{7,}">
+                </label>
+                <label>Email
+                    <input type="email" name="email" title="Enter a valid email address" autocomplete="email" placeholder="name@example.com" required>
+                </label>
+                <label>Mobile Phone
+                    <input type="tel" name="phone" title="Enter your mobile phone number" autocomplete="tel" required>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Business</legend>
+                <label>Business Name
+                    <input type="text" name="organization" title="Enter your business or organization name" autocomplete="organization" required>
+                </label>
+                <label>Membership Level
+                    <select name="membership" title="Choose a membership level" autocomplete="off" required>
+                        <option value="" disabled selected>Select a level ...</option>
+                        <option value="np">NP Membership (Non Profit)</option>
+                        <option value="bronze">Bronze Membership</option>
+                        <option value="silver">Silver Membership</option>
+                        <option value="gold">Gold Membership</option>
+                    </select>
+                </label>
+                <label>Business Description
+                    <textarea name="description" title="Describe your business or organization" autocomplete="off" rows="4"></textarea>
+                </label>
+            </fieldset>
+
+            <input type="hidden" name="timestamp" id="timestamp">
+
+            <input type="submit" value="Join Now">
+        </form>
+
+        <section class="levels" aria-label="Membership levels">
+            <div class="level-card np">
+                <h2>NP Membership</h2>
+                <p>For non profit organizations</p>
+                <a href="#np-modal" data-modal="np-modal">Learn More</a>
+            </div>
+            <div class="level-card bronze">
+                <h2>Bronze Membership</h2>
+                <p>R$ 500 / year</p>
+                <a href="#bronze-modal" data-modal="bronze-modal">Learn More</a>
+            </div>
+            <div class="level-card silver">
+                <h2>Silver Membership</h2>
+                <p>R$ 1,200 / year</p>
+                <a href="#silver-modal" data-modal="silver-modal">Learn More</a>
+            </div>
+            <div class="level-card gold">
+                <h2>Gold Membership</h2>
+                <p>R$ 2,500 / year</p>
+                <a href="#gold-modal" data-modal="gold-modal">Learn More</a>
+            </div>
+        </section>
+
+        <dialog id="np-modal" aria-labelledby="np-title">
+            <h2 id="np-title">NP Membership</h2>
+            <p><strong>Cost:</strong> No fee</p>
+            <ul>
+                <li>Listing in the member directory</li>
+                <li>Access to monthly networking events</li>
+                <li>Chamber newsletter</li>
+            </ul>
+            <button type="button" class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="bronze-modal" aria-labelledby="bronze-title">
+            <h2 id="bronze-title">Bronze Membership</h2>
+            <p><strong>Cost:</strong> R$ 500 per year</p>
+            <ul>
+                <li>All NP benefits</li>
+                <li>Two free training workshops per year</li>
+                <li>10% discount on chamber events</li>
+            </ul>
+            <button type="button" class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="silver-modal" aria-labelledby="silver-title">
+            <h2 id="silver-title">Silver Membership</h2>
+            <p><strong>Cost:</strong> R$ 1,200 per year</p>
+            <ul>
+                <li>All Bronze benefits</li>
+                <li>Chance to appear in the home page spotlights</li>
+                <li>Unlimited training workshops</li>
+                <li>20% discount on chamber events</li>
+            </ul>
+            <button type="button" class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="gold-modal" aria-labelledby="gold-title">
+            <h2 id="gold-title">Gold Membership</h2>
+            <p><strong>Cost:</strong> R$ 2,500 per year</p>
+            <ul>
+                <li>All Silver benefits</li>
+                <li>Priority spot in the home page spotlights</li>
+                <li>Banner advertising on the chamber website</li>
+                <li>Free entry to all special events</li>
+            </ul>
+            <button type="button" class="close-modal">Close</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="contact">
+            <p><strong>São Paulo Chamber of Commerce</strong></p>
+            <p>Rua Boa Vista, 51 - Centro</p>
+            <p>São Paulo - SP, 01014-911</p>
+            <p>contact@spchamber.org</p>
+            <p>(11) 3180-3000</p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/marcos-byu" target="_blank" rel="noopener">
+                <img src="images/github.svg" alt="GitHub" width="32" height="32">
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener">
+                <img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                <img src="images/instagram.svg" alt="Instagram" width="32" height="32">
+            </a>
+        </div>
+        <div class="info">
+            <p>WDD 231 Class Project</p>
+            <p>Marcos da Silva</p>
+            <p>&copy;<span id="currentyear"></span> São Paulo Chamber of Commerce</p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+</body>
+</html>

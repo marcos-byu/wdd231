@@ -72,6 +72,28 @@
         margin-bottom: 0;
     }
 
+    .join {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 1.5rem;
+        align-items: start;
+    }
+
+    .join h1 {
+        grid-column: 1 / -1;
+        margin: 0;
+    }
+
+    .levels {
+        margin-top: 0;
+    }
+
+    .application dl {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        gap: 0 1.5rem;
+    }
+
     footer {
         display: flex;
         justify-content: space-between;
