@@ -506,6 +506,74 @@ dialog h2 {
     color: var(--white);
 }
 
+/* discover page */
+.visit-message {
+    background-color: var(--accent);
+    color: var(--text);
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.place {
+    display: grid;
+    grid-template-areas:
+        "title"
+        "photo"
+        "desc"
+        "address"
+        "button";
+    gap: 0.75rem;
+    background-color: var(--white);
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.place h2 {
+    grid-area: title;
+    margin: 0;
+    color: var(--primary);
+}
+
+.place figure {
+    grid-area: photo;
+    margin: 0;
+    overflow: hidden;
+}
+
+.place img {
+    display: block;
+    width: 100%;
+}
+
+.place p {
+    grid-area: desc;
+    margin: 0;
+}
+
+.place address {
+    grid-area: address;
+}
+
+.place button {
+    grid-area: button;
+    font-family: var(--font);
+    font-size: 1rem;
+    padding: 0.75rem;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.place button:hover {
+    background-color: var(--secondary);
+}
+
 /* footer */
 footer {
     background-color: var(--primary);
