@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share a Recipe | Sabor do Brasil</title>
+    <meta name="description" content="Send your family's Brazilian recipe to Sabor do Brasil. Tell us the name, region, difficulty and ingredients of your dish.">
+    <meta name="author" content="Marcos da Silva">
+
+    <meta property="og:title" content="Share Your Brazilian Recipe - Sabor do Brasil">
+    <meta property="og:description" content="Send your family's Brazilian recipe to Sabor do Brasil. Tell us the name, region, difficulty and ingredients of your dish.">
+    <meta property="og:image" content="https://marcos-byu.github.io/wdd231/final/images/og-image.jpg">
+    <meta property="og:url" content="https://marcos-byu.github.io/wdd231/final/share.html">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/share.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Sabor do Brasil logo" width="48" height="48">
+        <span class="site-name">Sabor do Brasil</span>
+        <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links"></button>
+    </header>
+
+    <nav>
+        <ul id="nav-links" class="navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li class="active"><a href="share.html" aria-current="page">Share</a></li>
+        </ul>
+    </nav>
+
+    <main class="share-page">
+        <h1>Share Your Recipe</h1>
+
+        <form action="thankyou.html" method="get" class="share-form">
+            <label>Your Name
+                <input type="text" name="name" autocomplete="name" required minlength="2">
+            </label>
+
+            <label>Email
+                <input type="email" name="email" autocomplete="email" required>
+            </label>
+
+            <label>Recipe Name
+                <input type="text" name="recipe" autocomplete="off" required>
+            </label>
+
+            <label>Region
+                <select name="region" required>
+                    <option value="" disabled selected>Choose a region</option>
+                    <option value="North">North</option>
+                    <option value="Northeast">Northeast</option>
+                    <option value="Central-West">Central-West</option>
+                    <option value="Southeast">Southeast</option>
+                    <option value="South">South</option>
+                </select>
+            </label>
+
+            <fieldset>
+                <legend>Difficulty</legend>
+                <label><input type="radio" name="difficulty" value="Easy" required> Easy</label>
+                <label><input type="radio" name="difficulty" value="Medium"> Medium</label>
+                <label><input type="radio" name="difficulty" value="Hard"> Hard</label>
+            </fieldset>
+
+            <label>Ingredients
+                <textarea name="ingredients" rows="5" required></textarea>
+            </label>
+
+            <input type="hidden" name="timestamp" id="timestamp">
+
+            <input type="submit" value="Send Recipe" class="submit">
+        </form>
+
+        <aside class="tips">
+            <h2>Tips for a Great Recipe</h2>
+            <ul>
+                <li>Write the real name of the dish, like your family calls it.</li>
+                <li>Choose the region where the recipe comes from.</li>
+                <li>Put one ingredient per line with the amount.</li>
+                <li>Be honest about the difficulty. It helps beginners!</li>
+            </ul>
+            <p>Every month we choose new recipes from our visitors to add to the site.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="contact">
+            <p><strong>Sabor do Brasil</strong></p>
+            <p>Traditional recipes from every region of Brazil</p>
+            <p><a href="share.html">Share your family recipe</a></p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/marcos-byu" target="_blank" rel="noopener">
+                <img src="images/github.svg" alt="GitHub" width="32" height="32">
+            </a>
+            <a href="https://www.linkedin.com/in/marcosedasilva/" target="_blank" rel="noopener">
+                <img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32">
+            </a>
+        </div>
+        <div class="info">
+            <p>&copy;<span id="currentyear"></span> Sabor do Brasil | Marcos da Silva | Brazil</p>
+            <p><a href="https://youtu.be/eFTYJy_LImE" target="_blank" rel="noopener">Project Video</a> | <a href="attributions.html">Attributions</a></p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+</body>
+</html>

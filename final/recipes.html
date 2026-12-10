@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes | Sabor do Brasil</title>
+    <meta name="description" content="Browse traditional Brazilian recipes by region. See the time, difficulty and ingredients of each dish and save your favorites.">
+    <meta name="author" content="Marcos da Silva">
+
+    <meta property="og:title" content="Brazilian Recipes by Region - Sabor do Brasil">
+    <meta property="og:description" content="Browse traditional Brazilian recipes by region. See the time, difficulty and ingredients of each dish and save your favorites.">
+    <meta property="og:image" content="https://marcos-byu.github.io/wdd231/final/images/og-image.jpg">
+    <meta property="og:url" content="https://marcos-byu.github.io/wdd231/final/recipes.html">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/recipes.mjs" type="module"></script>
+</head>
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Sabor do Brasil logo" width="48" height="48">
+        <span class="site-name">Sabor do Brasil</span>
+        <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links"></button>
+    </header>
+
+    <nav>
+        <ul id="nav-links" class="navigation">
+            <li><a href="index.html">Home</a></li>
+            <li class="active"><a href="recipes.html" aria-current="page">Recipes</a></li>
+            <li><a href="share.html">Share</a></li>
+        </ul>
+    </nav>
+
+    <main class="recipes-page">
+        <h1>Brazilian Recipes</h1>
+
+        <div class="filter">
+            <label for="region">Show recipes from:</label>
+            <select id="region" name="region">
+                <option value="all">All Regions</option>
+                <option value="North">North</option>
+                <option value="Northeast">Northeast</option>
+                <option value="Central-West">Central-West</option>
+                <option value="Southeast">Southeast</option>
+                <option value="South">South</option>
+                <option value="favorites">My Saved Recipes</option>
+            </select>
+            <p id="count"></p>
+        </div>
+
+        <div id="recipe-list" class="recipe-grid"></div>
+
+        <dialog id="recipe-modal" aria-labelledby="modal-title"></dialog>
+    </main>
+
+    <footer>
+        <div class="contact">
+            <p><strong>Sabor do Brasil</strong></p>
+            <p>Traditional recipes from every region of Brazil</p>
+            <p><a href="share.html">Share your family recipe</a></p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/marcos-byu" target="_blank" rel="noopener">
+                <img src="images/github.svg" alt="GitHub" width="32" height="32">
+            </a>
+            <a href="https://www.linkedin.com/in/marcosedasilva/" target="_blank" rel="noopener">
+                <img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32">
+            </a>
+        </div>
+        <div class="info">
+            <p>&copy;<span id="currentyear"></span> Sabor do Brasil | Marcos da Silva | Brazil</p>
+            <p><a href="https://youtu.be/eFTYJy_LImE" target="_blank" rel="noopener">Project Video</a> | <a href="attributions.html">Attributions</a></p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+</body>
+</html>

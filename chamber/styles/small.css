@@ -5,7 +5,7 @@
     --background: #f5f5f5;
     --text: #222222;
     --white: #ffffff;
-    --font: "Roboto", Arial, sans-serif;
+    --border: 1px solid #cccccc;
 }
 
 * {
@@ -13,14 +13,36 @@
 }
 
 body {
-    font-family: var(--font);
+    font-family: "Roboto", Arial, sans-serif;
     color: var(--text);
     background-color: var(--background);
 }
 
 img {
+    display: block;
     max-width: 100%;
     height: auto;
+}
+
+/* same font in all form elements and buttons */
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+legend,
+dt,
+main a {
+    color: var(--primary);
 }
 
 /* header */
@@ -29,6 +51,10 @@ header {
     align-items: center;
     gap: 0.75rem;
     padding: 0.75rem 1rem;
+}
+
+header,
+footer {
     background-color: var(--primary);
     color: var(--white);
 }
@@ -47,7 +73,6 @@ header {
     background: none;
     border: 2px solid var(--white);
     border-radius: 5px;
-    cursor: pointer;
 }
 
 #menu::before {
@@ -98,10 +123,71 @@ main {
     padding: 1rem;
 }
 
-h1 {
-    color: var(--primary);
+/* white cards used in all pages */
+.member,
+.box,
+.spotlight,
+.join-form,
+.level-card,
+.application,
+.place {
+    background-color: var(--white);
+    border: var(--border);
+    border-radius: 8px;
+    padding: 1rem;
 }
 
+/* lists of cards */
+.grid,
+.home,
+.join,
+#spotlights,
+.levels,
+.places {
+    display: grid;
+    gap: 1rem;
+}
+
+.card-top h2,
+.box h2,
+.box ul,
+.spotlight h3,
+.level-card h2,
+.place h2,
+.place p,
+.temp,
+.desc {
+    margin: 0;
+}
+
+/* dark buttons */
+.close-modal,
+.place button,
+.join-form input[type="submit"] {
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+}
+
+.close-modal:hover,
+.place button:hover,
+.join-form input[type="submit"]:hover {
+    background-color: var(--secondary);
+}
+
+/* yellow links that look like buttons */
+.cta,
+.cta-link {
+    padding: 0.6rem 1.5rem;
+    background-color: var(--accent);
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* directory page */
 .view-buttons {
     display: flex;
     justify-content: center;
@@ -110,14 +196,11 @@ h1 {
 }
 
 .view-buttons button {
-    font-family: var(--font);
-    font-size: 1rem;
     padding: 0.5rem 1.5rem;
     background-color: var(--white);
     color: var(--primary);
     border: 2px solid var(--primary);
     border-radius: 5px;
-    cursor: pointer;
 }
 
 .view-buttons button.active,
@@ -126,11 +209,8 @@ h1 {
     color: var(--white);
 }
 
-/* member cards */
 .member {
-    background-color: var(--white);
-    border: 1px solid #cccccc;
-    border-radius: 8px;
+    padding: 0;
     overflow: hidden;
 }
 
@@ -141,9 +221,12 @@ h1 {
 }
 
 .card-top h2 {
-    margin: 0;
     font-size: 1.3rem;
-    color: var(--primary);
+}
+
+.card-body img {
+    width: 100px;
+    height: 100px;
 }
 
 .tagline {
@@ -158,30 +241,14 @@ h1 {
     padding: 1rem;
 }
 
-.card-body img {
-    width: 100px;
-    height: 100px;
-}
-
 .card-info p {
     margin: 0 0 0.4rem;
+}
+
+.card-info p,
+.spotlight p {
     font-size: 0.9rem;
     overflow-wrap: anywhere;
-}
-
-.card-info a {
-    color: var(--primary);
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1rem;
-}
-
-/* list view */
-.list .member {
-    border-radius: 0;
 }
 
 .list .member:nth-child(even) {
@@ -209,8 +276,6 @@ h1 {
 }
 
 .hero img {
-    display: block;
-    width: 100%;
     border-radius: 8px;
 }
 
@@ -218,16 +283,15 @@ h1 {
     position: absolute;
     right: 1rem;
     bottom: 1rem;
-    padding: 0.6rem 1rem;
-    background-color: var(--accent);
-    color: var(--text);
-    font-weight: 700;
-    text-decoration: none;
-    border-radius: 5px;
 }
 
 .cta:hover {
     background-color: var(--white);
+}
+
+.home h1,
+.join h1 {
+    margin: 0;
 }
 
 .home h1 {
@@ -235,17 +299,12 @@ h1 {
     text-align: center;
 }
 
-.box,
-.spotlight {
-    background-color: var(--white);
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    margin-bottom: 1rem;
+.box {
+    padding: 0;
     overflow: hidden;
 }
 
 .box h2 {
-    margin: 0;
     padding: 0.6rem 1rem;
     font-size: 1.2rem;
     background-color: var(--primary);
@@ -253,7 +312,6 @@ h1 {
 }
 
 .box ul {
-    margin: 0;
     padding: 1rem 1rem 1rem 2rem;
 }
 
@@ -269,53 +327,27 @@ h1 {
 }
 
 .temp {
-    margin: 0;
     font-size: 2rem;
     font-weight: 700;
 }
 
 .desc {
-    margin: 0;
     text-transform: capitalize;
 }
 
-.spotlight-area h2 {
-    color: var(--primary);
-}
-
 .spotlight {
-    padding: 1rem;
     text-align: center;
 }
 
-.spotlight h3 {
-    margin: 0;
-    color: var(--primary);
-}
-
 .spotlight img {
-    display: block;
     margin: 0.75rem auto;
 }
 
 .spotlight p {
     margin: 0.3rem 0;
-    font-size: 0.9rem;
-    overflow-wrap: anywhere;
-}
-
-.spotlight a {
-    color: var(--primary);
 }
 
 /* join page */
-.join-form {
-    background-color: var(--white);
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    padding: 1rem;
-}
-
 .join-form fieldset {
     border: 1px solid var(--secondary);
     border-radius: 8px;
@@ -326,14 +358,12 @@ h1 {
 .join-form legend {
     padding: 0 0.4rem;
     font-weight: 700;
-    color: var(--primary);
 }
 
 .join-form label {
     display: block;
     margin-top: 0.75rem;
     font-weight: 700;
-    font-size: 0.95rem;
 }
 
 .join-form input,
@@ -343,55 +373,29 @@ h1 {
     width: 100%;
     margin-top: 0.3rem;
     padding: 0.6rem;
-    font-family: var(--font);
-    font-size: 1rem;
     font-weight: 400;
     background-color: var(--white);
     border: 1px solid #767676;
     border-radius: 5px;
 }
 
-.join-form input:focus,
-.join-form select:focus,
-.join-form textarea:focus {
+.join-form :focus {
     outline: 3px solid var(--accent);
-    border-color: var(--primary);
 }
 
 .join-form input[type="submit"] {
-    margin-top: 0;
     font-weight: 700;
-    color: var(--white);
-    background-color: var(--primary);
-    border: none;
-    cursor: pointer;
-}
-
-.join-form input[type="submit"]:hover {
-    background-color: var(--secondary);
-}
-
-.levels {
-    display: grid;
-    gap: 1rem;
-    margin-top: 1rem;
 }
 
 .level-card {
-    padding: 1rem;
     text-align: center;
-    background-color: var(--white);
-    border: 1px solid #cccccc;
     border-left: 8px solid var(--secondary);
-    border-radius: 8px;
     opacity: 0;
     animation: slide-in 0.8s ease-out forwards;
 }
 
 .level-card h2 {
-    margin: 0;
     font-size: 1.2rem;
-    color: var(--primary);
 }
 
 .level-card p {
@@ -399,7 +403,6 @@ h1 {
 }
 
 .level-card a {
-    color: var(--primary);
     font-weight: 700;
 }
 
@@ -449,20 +452,13 @@ dialog::backdrop {
     background-color: #000000a6;
 }
 
-dialog h2 {
+dialog h2,
+.application h2 {
     margin-top: 0;
-    color: var(--primary);
 }
 
 .close-modal {
     padding: 0.5rem 1.5rem;
-    font-family: var(--font);
-    font-size: 1rem;
-    color: var(--white);
-    background-color: var(--primary);
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
 }
 
 /* thank you page */
@@ -470,19 +466,10 @@ dialog h2 {
     max-width: 600px;
     margin-bottom: 1.5rem;
     padding: 1rem 1.5rem;
-    background-color: var(--white);
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-}
-
-.application h2 {
-    margin-top: 0;
-    color: var(--primary);
 }
 
 .application dt {
     font-weight: 700;
-    color: var(--primary);
 }
 
 .application dd {
@@ -493,12 +480,6 @@ dialog h2 {
 
 .cta-link {
     display: inline-block;
-    padding: 0.6rem 1.5rem;
-    background-color: var(--accent);
-    color: var(--text);
-    font-weight: 700;
-    text-decoration: none;
-    border-radius: 5px;
 }
 
 .cta-link:hover {
@@ -509,7 +490,6 @@ dialog h2 {
 /* discover page */
 .visit-message {
     background-color: var(--accent);
-    color: var(--text);
     padding: 0.75rem 1rem;
     border-radius: 8px;
     text-align: center;
@@ -517,25 +497,18 @@ dialog h2 {
 }
 
 .place {
-    display: grid;
     grid-template-areas:
         "title"
         "photo"
         "desc"
         "address"
         "button";
+    display: grid;
     gap: 0.75rem;
-    background-color: var(--white);
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    padding: 1rem;
-    margin-bottom: 1rem;
 }
 
 .place h2 {
     grid-area: title;
-    margin: 0;
-    color: var(--primary);
 }
 
 .place figure {
@@ -545,13 +518,11 @@ dialog h2 {
 }
 
 .place img {
-    display: block;
     width: 100%;
 }
 
 .place p {
     grid-area: desc;
-    margin: 0;
 }
 
 .place address {
@@ -560,24 +531,12 @@ dialog h2 {
 
 .place button {
     grid-area: button;
-    font-family: var(--font);
-    font-size: 1rem;
     padding: 0.75rem;
-    background-color: var(--primary);
-    color: var(--white);
-    border: none;
     border-radius: 25px;
-    cursor: pointer;
-}
-
-.place button:hover {
-    background-color: var(--secondary);
 }
 
 /* footer */
 footer {
-    background-color: var(--primary);
-    color: var(--white);
     padding: 1rem;
 }
 
@@ -589,9 +548,4 @@ footer p {
     display: flex;
     gap: 1rem;
     margin: 1rem 0;
-}
-
-.social img {
-    width: 32px;
-    height: 32px;
 }

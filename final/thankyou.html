@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You | Sabor do Brasil</title>
+    <meta name="description" content="Thank you for sharing your recipe with Sabor do Brasil. See a summary of the recipe you sent.">
+    <meta name="author" content="Marcos da Silva">
+
+    <meta property="og:title" content="Thank You - Sabor do Brasil">
+    <meta property="og:description" content="Thank you for sharing your recipe with Sabor do Brasil. See a summary of the recipe you sent.">
+    <meta property="og:image" content="https://marcos-byu.github.io/wdd231/final/images/og-image.jpg">
+    <meta property="og:url" content="https://marcos-byu.github.io/wdd231/final/thankyou.html">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/thankyou.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Sabor do Brasil logo" width="48" height="48">
+        <span class="site-name">Sabor do Brasil</span>
+        <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links"></button>
+    </header>
+
+    <nav>
+        <ul id="nav-links" class="navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="share.html">Share</a></li>
+        </ul>
+    </nav>
+
+    <main class="thankyou-page">
+        <h1>Thank You for Sharing!</h1>
+        <p>We received your recipe. Here is what you sent:</p>
+
+        <dl class="summary">
+            <dt>Name</dt>
+            <dd id="name"></dd>
+            <dt>Email</dt>
+            <dd id="email"></dd>
+            <dt>Recipe</dt>
+            <dd id="recipe"></dd>
+            <dt>Region</dt>
+            <dd id="region"></dd>
+            <dt>Difficulty</dt>
+            <dd id="difficulty"></dd>
+            <dt>Ingredients</dt>
+            <dd id="ingredients"></dd>
+            <dt>Sent on</dt>
+            <dd id="date"></dd>
+        </dl>
+
+        <p><a href="recipes.html">Go back to the recipes</a></p>
+    </main>
+
+    <footer>
+        <div class="contact">
+            <p><strong>Sabor do Brasil</strong></p>
+            <p>Traditional recipes from every region of Brazil</p>
+            <p><a href="share.html">Share your family recipe</a></p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/marcos-byu" target="_blank" rel="noopener">
+                <img src="images/github.svg" alt="GitHub" width="32" height="32">
+            </a>
+            <a href="https://www.linkedin.com/in/marcosedasilva/" target="_blank" rel="noopener">
+                <img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32">
+            </a>
+        </div>
+        <div class="info">
+            <p>&copy;<span id="currentyear"></span> Sabor do Brasil | Marcos da Silva | Brazil</p>
+            <p><a href="https://youtu.be/eFTYJy_LImE" target="_blank" rel="noopener">Project Video</a> | <a href="attributions.html">Attributions</a></p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,108 @@
+@media (min-width: 640px) {
+    #menu {
+        display: none;
+    }
+
+    .navigation {
+        display: flex;
+        justify-content: flex-end;
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    .navigation a {
+        padding: 0.75rem 1.5rem;
+    }
+
+    main {
+        padding: 1.5rem;
+    }
+
+    .hero img {
+        aspect-ratio: auto;
+    }
+
+    .cta {
+        right: 1.5rem;
+        bottom: 1.5rem;
+        padding: 0.75rem 1.5rem;
+        font-size: 1.2rem;
+    }
+
+    .featured-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .featured-card {
+        grid-template-columns: 1fr;
+        align-items: start;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    .featured-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 2;
+        border-radius: 0;
+    }
+
+    .featured-text {
+        padding: 0 1rem 1rem;
+    }
+
+    .about {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 0 2rem;
+    }
+
+    .about h2 {
+        grid-column: 1 / -1;
+    }
+
+    .recipe-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .share-page {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 0 2rem;
+        align-items: start;
+    }
+
+    .share-page h1 {
+        grid-column: 1 / -1;
+    }
+
+    .tips {
+        margin-top: 0;
+    }
+
+    .summary {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 0.5rem 1rem;
+    }
+
+    .summary dd {
+        margin: 0;
+    }
+
+    footer {
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        text-align: left;
+    }
+
+    footer .info {
+        text-align: right;
+    }
+}
+
+@media (min-width: 960px) {
+    .recipe-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

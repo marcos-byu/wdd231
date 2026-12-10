@@ -1,0 +1,182 @@
+[
+    {
+        "name": "Feijoada",
+        "region": "Southeast",
+        "time": 180,
+        "difficulty": "Medium",
+        "servings": 8,
+        "image": "feijoada.webp",
+        "description": "Black beans slowly cooked with pork and beef. It is served with white rice, collard greens, farofa and orange slices, usually for lunch on Saturday.",
+        "ingredients": ["Black beans", "Dried beef (carne seca)", "Pork ribs", "Smoked sausage (linguiça)", "Bacon", "Onion and garlic", "Bay leaves"]
+    },
+    {
+        "name": "Pão de Queijo",
+        "region": "Southeast",
+        "time": 45,
+        "difficulty": "Easy",
+        "servings": 6,
+        "image": "pao-de-queijo.webp",
+        "description": "Cheese bread from Minas Gerais made with tapioca flour. It is crunchy outside and soft and chewy inside. Perfect with a cup of coffee.",
+        "ingredients": ["Tapioca flour (polvilho)", "Milk", "Vegetable oil", "Eggs", "Grated Minas or Parmesan cheese", "Salt"]
+    },
+    {
+        "name": "Coxinha",
+        "region": "Southeast",
+        "time": 90,
+        "difficulty": "Hard",
+        "servings": 6,
+        "image": "coxinha.webp",
+        "description": "Shredded chicken inside a soft dough shaped like a drop, covered with breadcrumbs and fried. It is the most popular snack in Brazilian bakeries.",
+        "ingredients": ["Chicken breast", "Chicken broth", "Flour", "Butter", "Onion", "Cream cheese (requeijão)", "Eggs and breadcrumbs"]
+    },
+    {
+        "name": "Brigadeiro",
+        "region": "Southeast",
+        "time": 30,
+        "difficulty": "Easy",
+        "servings": 8,
+        "image": "brigadeiro.webp",
+        "description": "A chocolate sweet made with condensed milk and rolled in chocolate sprinkles. No Brazilian birthday party is complete without brigadeiros.",
+        "ingredients": ["Sweetened condensed milk", "Cocoa powder", "Butter", "Chocolate sprinkles"]
+    },
+    {
+        "name": "Feijão Tropeiro",
+        "region": "Southeast",
+        "time": 50,
+        "difficulty": "Medium",
+        "servings": 6,
+        "image": "feijao-tropeiro.webp",
+        "description": "Beans mixed with cassava flour, bacon, sausage, eggs and collard greens. It was the food of the tropeiros, the cattle drivers of Minas Gerais.",
+        "ingredients": ["Carioca beans", "Cassava flour", "Bacon", "Sausage (linguiça)", "Eggs", "Collard greens", "Onion and garlic"]
+    },
+    {
+        "name": "Moqueca Baiana",
+        "region": "Northeast",
+        "time": 50,
+        "difficulty": "Medium",
+        "servings": 4,
+        "image": "moqueca.webp",
+        "description": "A fish stew from Bahia with coconut milk, palm oil (dendê), tomatoes and peppers. It is cooked and served in a clay pot.",
+        "ingredients": ["White fish", "Coconut milk", "Palm oil (dendê)", "Tomatoes", "Bell peppers", "Onion", "Cilantro and lime"]
+    },
+    {
+        "name": "Acarajé",
+        "region": "Northeast",
+        "time": 120,
+        "difficulty": "Hard",
+        "servings": 6,
+        "image": "acaraje.webp",
+        "description": "Black-eyed pea fritters fried in palm oil and filled with vatapá and shrimp. The baianas sell them on the streets of Salvador.",
+        "ingredients": ["Black-eyed peas", "Onion", "Salt", "Palm oil (dendê)", "Vatapá", "Dried shrimp", "Hot pepper sauce"]
+    },
+    {
+        "name": "Tapioca",
+        "region": "Northeast",
+        "time": 15,
+        "difficulty": "Easy",
+        "servings": 2,
+        "image": "tapioca.webp",
+        "description": "A thin crepe made only with cassava starch cooked in a hot pan. You can fill it with cheese, coconut, ham or banana with cinnamon.",
+        "ingredients": ["Hydrated cassava starch (goma)", "Salt", "Coalho cheese", "Grated coconut", "Butter"]
+    },
+    {
+        "name": "Baião de Dois",
+        "region": "Northeast",
+        "time": 60,
+        "difficulty": "Medium",
+        "servings": 6,
+        "image": "baiao-de-dois.webp",
+        "description": "Rice and beans cooked together with coalho cheese, sun-dried beef and cilantro. It is a classic dish from Ceará.",
+        "ingredients": ["Rice", "Cowpeas (feijão-de-corda)", "Sun-dried beef (carne de sol)", "Coalho cheese", "Bacon", "Onion and garlic", "Cilantro"]
+    },
+    {
+        "name": "Cocada",
+        "region": "Northeast",
+        "time": 40,
+        "difficulty": "Easy",
+        "servings": 10,
+        "image": "cocada.webp",
+        "description": "A sweet coconut candy sold on the beaches of the Northeast. It can be white or brown, soft or crunchy.",
+        "ingredients": ["Fresh grated coconut", "Sugar", "Water", "Sweetened condensed milk", "Cloves"]
+    },
+    {
+        "name": "Churrasco",
+        "region": "South",
+        "time": 90,
+        "difficulty": "Medium",
+        "servings": 8,
+        "image": "churrasco.webp",
+        "description": "The gaúcho barbecue. Picanha and other meats are seasoned only with coarse salt and grilled over charcoal on long skewers.",
+        "ingredients": ["Picanha (top sirloin cap)", "Coarse salt", "Sausage", "Chicken hearts", "Charcoal", "Vinaigrette (vinagrete)"]
+    },
+    {
+        "name": "Arroz Carreteiro",
+        "region": "South",
+        "time": 45,
+        "difficulty": "Easy",
+        "servings": 6,
+        "image": "arroz-carreteiro.webp",
+        "description": "Rice cooked with dried beef or leftover barbecue. It was created by the ox-cart drivers (carreteiros) of Rio Grande do Sul.",
+        "ingredients": ["Rice", "Dried beef or leftover churrasco", "Onion", "Garlic", "Tomato", "Parsley", "Oil"]
+    },
+    {
+        "name": "Cuca",
+        "region": "South",
+        "time": 75,
+        "difficulty": "Medium",
+        "servings": 10,
+        "image": "cuca.webp",
+        "description": "A sweet cake with a crumb topping brought by German immigrants to the South of Brazil. The banana cuca is the most famous.",
+        "ingredients": ["Flour", "Sugar", "Eggs", "Milk", "Butter", "Yeast", "Bananas and cinnamon"]
+    },
+    {
+        "name": "Pato no Tucupi",
+        "region": "North",
+        "time": 240,
+        "difficulty": "Hard",
+        "servings": 6,
+        "image": "pato-no-tucupi.webp",
+        "description": "Duck cooked in tucupi, a yellow broth made from wild cassava, with jambu leaves that make your mouth tingle. It is the main dish of the Círio de Nazaré in Belém.",
+        "ingredients": ["Duck", "Tucupi", "Jambu leaves", "Garlic", "Chicory", "Basil", "Lime and salt"]
+    },
+    {
+        "name": "Açaí na Tigela",
+        "region": "North",
+        "time": 10,
+        "difficulty": "Easy",
+        "servings": 2,
+        "image": "acai.webp",
+        "description": "Frozen açaí pulp blended into a thick cream. In the Amazon people eat it with fish and cassava flour. In other places it comes with banana and granola.",
+        "ingredients": ["Frozen açaí pulp", "Banana", "Guaraná syrup", "Granola", "Honey"]
+    },
+    {
+        "name": "Tacacá",
+        "region": "North",
+        "time": 60,
+        "difficulty": "Medium",
+        "servings": 4,
+        "image": "tacaca.webp",
+        "description": "A hot soup from Pará served in a gourd bowl (cuia). It has tucupi, tapioca gum, jambu leaves and dried shrimp.",
+        "ingredients": ["Tucupi", "Tapioca starch", "Jambu leaves", "Dried shrimp", "Garlic", "Chili pepper", "Salt"]
+    },
+    {
+        "name": "Galinhada",
+        "region": "Central-West",
+        "time": 70,
+        "difficulty": "Easy",
+        "servings": 6,
+        "image": "galinhada.webp",
+        "description": "Chicken and rice cooked in one pot with turmeric, which gives the yellow color. It is a family dish from Goiás, sometimes made with pequi.",
+        "ingredients": ["Chicken thighs", "Rice", "Turmeric (açafrão-da-terra)", "Onion", "Garlic", "Tomato", "Green onion"]
+    },
+    {
+        "name": "Pamonha",
+        "region": "Central-West",
+        "time": 120,
+        "difficulty": "Hard",
+        "servings": 10,
+        "image": "pamonha.webp",
+        "description": "A paste of fresh green corn wrapped in corn husks and boiled. It can be sweet or salty and is very popular in Goiás.",
+        "ingredients": ["Fresh green corn", "Sugar or salt", "Milk", "Butter", "Corn husks", "Cheese (optional)"]
+    }
+]
